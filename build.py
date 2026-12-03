@@ -59,7 +59,7 @@ def build():
     (OUT / ".nojekyll").touch()
     (OUT / "index.html").write_text(page("课程目录", course_index(outline)), encoding="utf-8")
     body = (ROOT / LESSON).read_text(encoding="utf-8")
-    (OUT / LESSON).write_text(page("第一讲 · 固态基础", body, "../"), encoding="utf-8")
+    (OUT / LESSON).write_text(page("第一讲 · 半导体材料", body, "../"), encoding="utf-8")
 
 
 if __name__ == "__main__":

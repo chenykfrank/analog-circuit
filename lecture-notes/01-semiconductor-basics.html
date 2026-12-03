@@ -1,88 +1,57 @@
 <nav><a href="../index.html#curriculum">课程目录</a></nav>
 <header>
-  <p class="meta">Caltech EE114 · Analog Circuit Design</p>
-  <h1>第一讲　固态基础</h1>
-  <p>Basic Solid State</p>
+  <p class="meta">Caltech EE114 · Analog Circuit Design · 2019</p>
+  <h1>第一讲　半导体材料</h1>
+  <p>Ali Hajimiri，<cite>Analog: Inexact Science, Vibrant Art</cite>（2023 年 1 月草稿），<a href="https://chic.caltech.edu/wp-content/uploads/2026/08/Hajimiri_Analog_DRAFT012023.pdf#page=9">§1.1.1–§1.1.4，印刷页 1–15</a>。</p>
+  <p class="meta">课程视频　<a href="https://www.youtube.com/watch?v=403CnTftB4M">101N　能带、电子与空穴</a> · <a href="https://www.youtube.com/watch?v=cOILmRaS5tc">102N　掺杂与载流子分布</a></p>
 </header>
 
-<section id="materials">
-  <h2>1　半导体材料与掺杂</h2>
-  <p>长度为 ℓ、截面积为 A 的均匀样品，沿长度方向的电阻为 <i>R</i> = ρℓ/A。电阻率 ρ 的单位是 Ω·m。按电阻率由低到高排列，依次为导体、半导体和绝缘体。半导体的电阻率对杂质浓度和温度尤其敏感。</p>
+<section id="resistance">
+  <h2>1.1.1　宏观性质</h2>
+  <p>一块均匀材料长 L、宽 W、厚 t，电流沿长度方向流过。若两端面等势，其电阻由电阻率 ρ 和几何尺寸共同决定：</p>
+  <div class="eq">R = ρL/A = ρL/(Wt)。 <small>（1.1）</small></div>
+  <p>在集成电路中，同一层薄膜的厚度通常固定。定义<strong>方块电阻</strong> R<sub>□</sub> = ρ/t，则</p>
+  <div class="eq">R = R<sub>□</sub> · L/W。 <small>（1.2）</small></div>
+  <p>长宽比 L/W 即沿电流方向串联的方块数。例如 L = 3W 时，电阻为 3R<sub>□</sub>。方块电阻常以 Ω/□ 表示，材料的电阻率则以 Ω·m 表示。铝和二氧化硅都用于集成电路，前者的电阻率约为 10<sup>−8</sup> Ω·m，后者约为 10<sup>14</sup> Ω·m。要解释这 22 个数量级的差异，需要考察电子可占据的能态。</p>
+</section>
 
-  <h3>能带的形成</h3>
-  <p>设晶体由 N 个相同原子组成。原子相距很远时，同一原子轨道在不同原子上具有相同能量。间距减小后，轨道重叠，原先简并的能级分裂。宏观晶体中，分裂出的能级极为密集，形成能带。</p>
-  <figure>
-    <img src="../assets/l1/bands.png" width="800" alt="从右向左原子间距减小，孤立原子的 s、p 能级展宽并重组，形成由禁带隔开的两组能态。">
-    <figcaption>图 1　能量随原子间距的变化。由右向左读图，左端的数字为各带可容纳的单电子态数，已计入自旋。</figcaption>
-  </figure>
-  <p>以图中的 2s、2p 价轨道为例，N 个原子分别提供 2N 和 6N 个态。在四面体键合的晶体中，s、p 轨道发生 sp<sup>3</sup> 杂化，成键态与反键态各有 4N 个。每个Ⅳ族原子贡献四个价电子，故在 0 K 的理想晶体中，4N 个电子恰好填满价带，导带为空。晶体受热时，一个价电子跃入导带，价带便留下一个可移动的空穴。</p>
+<section id="bands">
+  <h2>1.1.2　微观图像</h2>
+  <p><strong>从原子能级到晶体能带。</strong>以氢原子的玻尔模型为例，动量为 p 的电子具有德布罗意波长 λ = h/p。圆轨道能容纳整数个波长时，电子波满足驻波条件。用 j 表示轨道量子数，有</p>
+  <div class="eq">2πr = jλ，　pr = jh/(2π)，　j = 1, 2, …。 <small>（据 1.3–1.4）</small></div>
+  <p>库仑引力提供向心力。将上式代入力平衡条件，得到允许的轨道半径与 j² 成正比。取电子与原子核相距无穷远时的势能为零，动能与势能之和为</p>
+  <div class="eq">E<sub>j</sub> = −13.6 eV/j²。 <small>（1.8）</small></div>
+  <p>两个相同原子相距很远时，对应轨道的能量相同。原子靠近后，轨道耦合，能级分裂。晶体包含大量原子，分裂后的能级密集成带；相邻允许能带之间没有允许态的能量区间称为<strong>禁带</strong>。</p>
+  <figure><img src="../assets/l1/bands.png" alt="从右向左，原子间距减小，原本离散的原子能级展宽，最终在晶格间距处分为若干允许带。">
+    <figcaption>原子间距由右向左减小。以金刚石晶格为例，N 个碳原子的 2s、2p 态重组为两条各容纳 4N 个电子的能带。参见书稿图 1.9。</figcaption></figure>
+  <p><strong>电子与空穴。</strong>在理想本征硅中，每个原子与四个近邻形成共价键。0 K 时，价带全满，导带全空。满带中各态的电流贡献相互抵消，空带中又没有载流子。金属具有部分填充的能带或相互重叠的能带。半导体与绝缘体均可有满价带和空导带，但半导体的带隙较小，电子更容易受热激发。</p>
+  <p>一个价电子跃过带隙进入导带，同时在价带留下一个空态。相邻电子填入该空态后，空态沿相反方向移动，等效为电荷 +q 的<strong>空穴</strong>。导带电子回到价带空态时，一对电子和空穴复合。热平衡时产生率等于复合率；在本征材料中，成对产生的载流子满足 n = p = n<sub>i</sub>。</p>
+</section>
 
-  <h3>施主、受主与温度</h3>
-  <p>在Ⅳ族晶体中，替位杂质与基体原子的价电子数之差决定其作用。以硅为例，磷比硅多一个价电子，该电子受束缚较弱，易被激发到导带。磷失去电子后成为固定的正离子，称为<strong>电离施主</strong>。硼比硅少一个价电子，可从价带接受一个电子，成为固定的负离子，同时在价带留下空穴。硼是<strong>受主</strong>。施主电离后的正电荷来自固定在晶格中的原子核与剩余电子的净电荷。空穴则是价带中可移动的空态。</p>
-  <table>
-    <caption>手稿所列的三组元素</caption>
-    <thead><tr><th scope="col">Ⅲ族</th><th scope="col">Ⅳ族</th><th scope="col">Ⅴ族</th></tr></thead>
-    <tbody>
-      <tr><td>B</td><td>C</td><td>N</td></tr>
-      <tr><td>Al</td><td>Si</td><td>P</td></tr>
-      <tr><td>Ga</td><td>Ge</td><td>As</td></tr>
-    </tbody>
-  </table>
-  <p>浅施主能级 E<sub>D</sub> 略低于导带底 E<sub>C</sub>，浅受主能级 E<sub>A</sub> 略高于价带顶 E<sub>V</sub>。施主掺杂时电子为多数载流子（n &gt; p），受主掺杂时空穴为多数载流子（p &gt; n）。</p>
-  <figure>
-    <img src="../assets/l1/doping.png" width="800" alt="左图标出导带底附近的施主能级和价带顶附近的受主能级。右图比较施主掺杂和本征材料的电子浓度随温度的变化。">
-    <figcaption>图 2　杂质能级与电子浓度。右图实线为施主掺杂样品，虚线为本征样品。纵轴表示电子浓度，曲线仅示变化趋势。</figcaption>
-  </figure>
-  <ol class="regions">
-    <li><strong>冻结区。</strong>低温下，大部分施主电子仍束缚于杂质原子。温度升高，施主逐渐电离，导带电子浓度 n 上升。</li>
-    <li><strong>杂质主导区。</strong>施主已基本电离，本征激发仍弱。若受主补偿可忽略，n ≈ N<sub>D</sub>，曲线出现平台。手稿标注的工作温区位于此处。</li>
-    <li><strong>本征区。</strong>热激发产生的电子–空穴对远多于施主提供的电子，n 与 p 均趋近同温度下的本征浓度 n<sub>i</sub>。</li>
-  </ol>
+<section id="doping">
+  <h2>1.1.3　掺杂</h2>
+  <p>用磷原子取代硅原子时，五个价电子中有四个参与成键，第五个电子受杂质离子的束缚较弱。书稿把它看作硅介质中的类氢电子。仅计入相对介电常数 ε<sub>r</sub> ≈ 11.7 的屏蔽作用，估得束缚能量级为 13.6 eV/ε<sub>r</sub>² ≈ 0.1 eV，远小于硅的带隙 1.11 eV（式 1.9）。因此，从施主能级 E<sub>D</sub> 激发电子到导带所需的能量远小于产生一对本征载流子所需的能量。</p>
+  <p><strong>施主</strong>释放一个电子后，晶格中留下固定的正离子。<strong>受主</strong>的情形相反：硼取代硅时少一个成键电子，可以从价带接受一个电子，成为固定的负离子，并在价带留下可移动的空穴。浅施主能级靠近导带底 E<sub>C</sub>，浅受主能级靠近价带顶 E<sub>V</sub>。</p>
+  <figure><img src="../assets/l1/doping.png" alt="左图标出靠近导带的施主能级和靠近价带的受主能级；右图中施主掺杂样品的电子浓度先增加，再出现平台，最后接近本征曲线。">
+    <figcaption>杂质能级与电子浓度的温度依赖。右图实线为施主掺杂样品，虚线为本征样品；N<sub>D</sub> 为施主浓度。参见书稿图 1.16、1.18、1.19。</figcaption></figure>
+  <p>对仅含浅施主的样品，升温时依次经过三个区域。低温<strong>冻结区</strong>中，只有部分施主电离，n 随温度上升。进入<strong>杂质主导区</strong>后，施主基本全部电离，而本征激发仍弱，故 n ≈ N<sub>D</sub>；器件通常在此区工作，载流子浓度主要由掺杂量决定。进入高温<strong>本征区</strong>后，热激发产生的电子–空穴对占主导，n 和 p 均趋近 n<sub>i</sub>。</p>
 </section>
 
 <section id="statistics">
-  <h2>2　热平衡下的载流子分布</h2>
-  <h3>费米–狄拉克分布与玻尔兹曼近似</h3>
-  <p>热平衡时，能量为 E 的一个允许态被电子占据的概率为</p>
-  <div class="eq"><i>f</i>(E) = 1 / {1 + exp[(E − E<sub>F</sub>)/(kT)]}。</div>
-  <p>E<sub>F</sub> 为费米能级，k 为玻尔兹曼常数，T 为绝对温度。当 T 趋于零时，分布趋于阶跃。T &gt; 0 时，阶跃在 E<sub>F</sub> 附近展宽，且 f(E<sub>F</sub>) = 1/2。</p>
-  <figure>
-    <img src="../assets/l1/statistics.png" width="800" alt="左图比较零温极限的阶跃与有限温度下的费米分布。右图阴影表示从阈值 E₁ 到无穷大的玻尔兹曼权重积分。">
-    <figcaption>图 3　左为单个能态的占据概率，右为高能尾部的积分。阴影面积随阈值 E<sub>1</sub> 升高而指数衰减。</figcaption>
-  </figure>
-  <p>当 E − E<sub>F</sub> &gt; 3kT 时，分母中的指数项远大于 1，可用玻尔兹曼近似 f(E) ≈ exp[−(E − E<sub>F</sub>)/(kT)]。固定温度及费米能级，把与 E 无关的因子提出，阈值 E<sub>1</sub> 以上的指数权重积分为</p>
-  <div class="eq"><math aria-label="从 E₁ 到无穷大积分，结果为 kT 乘以 exp(−E₁/kT)"><mrow><msubsup><mo>∫</mo><msub><mi>E</mi><mn>1</mn></msub><mi>∞</mi></msubsup><msup><mi>e</mi><mrow><mo>−</mo><mi>E</mi><mo>/</mo><mo>(</mo><mi>k</mi><mi>T</mi><mo>)</mo></mrow></msup><mspace width=".2em"/><mi>d</mi><mi>E</mi><mo>=</mo><mi>k</mi><mi>T</mi><msup><mi>e</mi><mrow><mo>−</mo><msub><mi>E</mi><mn>1</mn></msub><mo>/</mo><mo>(</mo><mi>k</mi><mi>T</mi><mo>)</mo></mrow></msup></mrow></math>。</div>
-  <p>手稿用这一面积说明高能电子的稀少。求实际电子所占的比例时，还须用态密度对 f(E) 加权，并按电子总数归一化。</p>
-
-  <h3>电子浓度、空穴浓度与本征能级</h3>
-  <p>对非简并半导体，设 N<sub>C</sub>、N<sub>V</sub> 分别为导带和价带的有效态密度。对导带的已占据态和价带的空态分别求和，得</p>
-  <div class="eq">n = N<sub>C</sub> exp[(E<sub>F</sub> − E<sub>C</sub>)/(kT)]，<br>
-  p = N<sub>V</sub> exp[(E<sub>V</sub> − E<sub>F</sub>)/(kT)]。</div>
-  <p>本征材料满足 n = p = n<sub>i</sub>，此时的费米能级记为 E<sub>i</sub>。令上两式中的 E<sub>F</sub> = E<sub>i</sub>，得 n<sub>i</sub> = N<sub>C</sub> exp[(E<sub>i</sub> − E<sub>C</sub>)/(kT)] = N<sub>V</sub> exp[(E<sub>V</sub> − E<sub>i</sub>)/(kT)]。以 n<sub>i</sub> 为基准，可将浓度写为</p>
-  <div class="eq">n = n<sub>i</sub> exp[(E<sub>F</sub> − E<sub>i</sub>)/(kT)]，<br>
-  p = n<sub>i</sub> exp[(E<sub>i</sub> − E<sub>F</sub>)/(kT)]。</div>
-  <p>因此，E<sub>F</sub> 高于 E<sub>i</sub> 时，电子浓度增大，空穴浓度减小。两式相乘，指数因子抵消，得热平衡下的<strong>质量作用定律</strong>　np = n<sub>i</sub><sup>2</sup>。</p>
+  <h2>1.1.4　载流子分布</h2>
+  <p>在温度 T &gt; 0 的热平衡状态下，能量为 E 的一个允许态被电子占据的概率为</p>
+  <div class="eq"><math aria-label="费米–狄拉克分布"><mrow><mi>f</mi><mo stretchy="false">(</mo><mi>E</mi><mo stretchy="false">)</mo></mrow><mo>=</mo><mfrac><mn>1</mn><mrow><mn>1</mn><mo>+</mo><mi>exp</mi><mo>[</mo><mo>(</mo><mi>E</mi><mo>−</mo><msub><mi>E</mi><mi>F</mi></msub><mo>)</mo><mo>/</mo><mo>(</mo><mi>k</mi><mi>T</mi><mo>)</mo><mo>]</mo></mrow></mfrac></math>。 <small>（1.10）</small></div>
+  <p>E<sub>F</sub> 为费米能级，k 为玻尔兹曼常数。在 E = E<sub>F</sub> 处，占据概率恰为 1/2。当 E − E<sub>F</sub> &gt; 3kT 时，分母中的指数项占主导。当 E<sub>F</sub> − E &gt; 3kT 时，能态几乎全被占据。两侧的玻尔兹曼近似分别为</p>
+  <div class="eq">f(E) ≈ exp[−(E − E<sub>F</sub>)/(kT)]， <small>（1.11）</small><br>
+    1 − f(E) ≈ exp[(E − E<sub>F</sub>)/(kT)]。 <small>（由 1.12）</small></div>
+  <figure><img src="../assets/l1/statistics.png" alt="费米分布在费米能级处取二分之一。高能一侧近似指数衰减，阈值以上指数权重的积分也按指数衰减。">
+    <figcaption>左图比较零温极限与有限温度下的占据概率。右图阴影为阈值 E<sub>1</sub> 以上的玻尔兹曼权重；固定 T 和 E<sub>F</sub> 时，该积分正比于 exp[−E<sub>1</sub>/(kT)]。参见书稿式（1.13）。</figcaption></figure>
+  <p>在非简并条件下，用导带态密度对 f(E) 加权求和，得到电子浓度 n；用价带态密度对 1 − f(E) 加权求和，得到空穴浓度 p。令 N<sub>C</sub>、N<sub>V</sub> 分别为导带和价带的有效态密度，则</p>
+  <div class="eq">n = N<sub>C</sub> exp[(E<sub>F</sub> − E<sub>C</sub>)/(kT)]， <small>（1.14）</small><br>
+    p = N<sub>V</sub> exp[(E<sub>V</sub> − E<sub>F</sub>)/(kT)]。 <small>（1.15）</small></div>
+  <p>对同一材料、同一温度，令 E<sub>F</sub> 等于本征费米能级 E<sub>i</sub>，上两式即给出 n = p = n<sub>i</sub>（式 1.16）。将掺杂材料的浓度分别除以本征值，N<sub>C</sub> 和 N<sub>V</sub> 消去，得</p>
+  <div class="eq">n/n<sub>i</sub> = exp[(E<sub>F</sub> − E<sub>i</sub>)/(kT)]，<br>
+    p/n<sub>i</sub> = exp[(E<sub>i</sub> − E<sub>F</sub>)/(kT)]。 <small>（据 1.17）</small></div>
+  <p>费米能级上移时，电子浓度增大，空穴浓度按相同比例减小。两式相乘，指数因子相消，得到热平衡下的<strong>质量作用定律</strong>：</p>
+  <div class="eq">np = n<sub>i</sub><sup>2</sup>。 <small>（1.18）</small></div>
 </section>
-
-<section id="transport">
-  <h2>3　电子运动与电导率</h2>
-  <h3>热运动与漂移速度</h3>
-  <p>在经典近似下，电子的三个平动自由度各有平均动能 kT/2。设 m<sup>∗</sup> 为电子有效质量，由能量均分得</p>
-  <div class="eq">(1/2)m<sup>∗</sup>⟨v²⟩ = (3/2)kT，　v<sub>rms</sub> = √(3kT/m<sup>∗</sup>)。</div>
-  <p>在 300 K，均方根热速率约为 10<sup>5</sup> m/s。无电场时，各方向的热运动等可能，平均速度为零。外加电场 <b>E</b> 后，电子在两次碰撞之间受力 −q<b>E</b>，其中 q &gt; 0 为元电荷。</p>
-  <p>手稿采用等间隔碰撞模型。设每次自由飞行历时 τ<sub>c</sub>，碰撞使定向速度重新归零。一次飞行结束时，动量增量为 m<sup>∗</sup>Δ<b>v</b> = −q<b>E</b>τ<sub>c</sub>。定向速度从零线性增长，故这段时间内的平均值为末值的一半：</p>
-  <div class="eq"><b>v</b><sub>d,n</sub> = Δ<b>v</b>/2 = −[qτ<sub>c</sub>/(2m<sup>∗</sup>)]<b>E</b>。</div>
-  <p>一般以低场关系 <b>v</b><sub>d,n</sub> = −μ<sub>n</sub><b>E</b> 定义电子迁移率 μ<sub>n</sub>。负号表示电子的漂移方向与电场相反。强场下，漂移速率逐渐趋于饱和值 v<sub>sat</sub>。</p>
-
-  <h3>由载流子通量求电导率</h3>
-  <p>取垂直于输运方向、面积为 A 的截面。在时间 dt 内，电子的净位移为 v<sub>d,n</sub> dt。沿所选正方向计数，穿过截面的净电荷为 dQ = −qnA v<sub>d,n</sub> dt。除以 A dt，得电子漂移电流密度。空穴带正电，其漂移方向与电场相同，因此</p>
-  <div class="eq"><b>J</b><sub>n</sub> = −qn<b>v</b><sub>d,n</sub> = qnμ<sub>n</sub><b>E</b>，<br>
-  <b>J</b><sub>p</sub> = qp<b>v</b><sub>d,p</sub> = qpμ<sub>p</sub><b>E</b>。</div>
-  <p>两类载流子对常规电流的贡献同向。由 <b>J</b> = <b>J</b><sub>n</sub> + <b>J</b><sub>p</sub> = σ<b>E</b>，得到低场电导率及其与电阻率的关系：</p>
-  <div class="eq"><strong>σ = q(nμ<sub>n</sub> + pμ<sub>p</sub>)</strong>，　ρ = 1/σ。</div>
-</section>
-
-<footer id="sources">
-  <p>据手写稿 <cite>L1 Basic Solid State</cite> 整理。三节依次对应原稿第 1、2、3 页。第 3 页末仅列下一主题「p–n 结」。</p>
-  <p>相关课程视频　<a href="https://www.youtube.com/watch?v=403CnTftB4M">101N</a> · <a href="https://www.youtube.com/watch?v=cOILmRaS5tc">102N</a></p>
-</footer>
