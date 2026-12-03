@@ -1,40 +1,48 @@
-<header class="lesson-head">
-<p class="eyebrow">主题 01 · 器件物理与模型</p>
-<h1>半导体基础：<br>能带、载流子与掺杂</h1>
-<p class="lead">从“为什么有些电子能导电”出发，建立能带、电子与空穴的图像，再用掺杂和费米能级描述载流子的数量。</p>
-<div class="meta"><span>101N + 102N</span><span>书稿 §1.1.1–§1.1.4</span><span>中文学习笔记 · 首版</span></div>
-<div class="actions"><a class="button" href="https://www.youtube.com/watch?v=403CnTftB4M">观看 101N</a><a class="button secondary" href="https://www.youtube.com/watch?v=cOILmRaS5tc">观看 102N</a><a href="#sources">讲义与来源</a></div>
+<nav><a href="../index.html#curriculum">课程目录</a></nav>
+<header>
+  <p class="meta">Caltech EE114 · Analog Circuit Design · 2019</p>
+  <h1>1.1　半导体材料</h1>
+  <p><a href="https://www.youtube.com/watch?v=403CnTftB4M">101N　能带、电子与空穴</a><br>
+     <a href="https://www.youtube.com/watch?v=cOILmRaS5tc">102N　掺杂、载流子浓度与分布</a></p>
 </header>
-<aside class="callout"><strong>先抓住这条主线</strong><p>能带决定“有哪些允许的状态”，费米分布描述“状态被占据的概率”，两者一起决定电子和空穴浓度。掺杂改变平衡时的费米能级，从而改变多数与少数载流子的数量。</p></aside>
-<nav class="toc" aria-label="本篇目录"><strong>本篇目录</strong><a href="#resistance">电阻与方块电阻</a><a href="#bands">从能级到能带</a><a href="#holes">电子、空穴与复合</a><a href="#doping">施主、受主与温度</a><a href="#statistics">费米分布与载流子浓度</a><a href="#lab">掺杂小实验</a><a href="#review">例题与自测</a></nav>
-<section id="resistance"><p class="eyebrow">101N · 宏观起点</p><h2>电阻先由材料和几何共同决定</h2>
-<p>对均匀、截面恒定的电阻条，在欧姆导电模型下，长度增加会增大电阻，截面积增加会减小电阻。材料性质用电阻率 ρ 表示：</p>
-<div class="equation">R = ρL/A = (ρ/t)(L/W) = R<sub>□</sub> · L/W</div>
-<p>L 是电流方向的长度，W 是宽度，t 是薄膜厚度。固定厚度后，R<sub>□</sub> = ρ/t 称为<strong>方块电阻</strong>（sheet resistance，常写 Ω/□）。L/W 是无量纲的“方块数”，不表示需要把材料实际切成方块。</p>
-<div class="example"><strong>自己算一次</strong><p>若 R<sub>□</sub> = 100 Ω/□，电阻条长 20 μm、宽 2 μm，则 R = 100 × 10 = 1 kΩ。长度和宽度同时放大两倍，厚度不变时，电阻仍为 1 kΩ。这里忽略接触电阻和边缘效应。</p></div></section>
-<section id="bands"><h2>从离散能级，到晶体中的能带</h2>
-<p>孤立原子的束缚电子只允许取某些离散能量。书稿以氢原子的 Bohr 模型提供直观入口：将电子的德布罗意波看作满足周期条件的驻波，可得到离散轨道及能量。</p>
-<div class="equation">λ = h/p，　2πr = jλ，　E<sub>j</sub> = −13.6 eV / j²</div>
-<p>这里 j 是正整数，避免与后文电子浓度 n 混淆。Bohr 模型只用于理解能级量子化，不是计算真实硅晶体能带的完整模型。大量原子靠近形成晶体后，原子间相互作用使能级分裂成密集的允许态，宏观上表现为能带；能带之间可能存在没有允许态的禁带。</p>
-<figure><svg viewBox="0 0 720 265" role="img" aria-labelledby="band-title band-desc"><title id="band-title">半导体能带与电子空穴对</title><desc id="band-desc">上方导带与下方价带间隔禁带。电子受激发到导带，价带中留下空穴。图为概念示意，不按能量比例绘制。</desc><rect x="110" y="32" width="450" height="57" rx="8" fill="#e0ecff"/><rect x="110" y="180" width="450" height="57" rx="8" fill="#e2f3ed"/><path d="M70 240V28m-7 10 7-10 7 10" fill="none" stroke="#53627b" stroke-width="2"/><text x="26" y="22">E</text><text x="580" y="65">导带</text><text x="580" y="215">价带</text><text x="115" y="115">E<tspan baseline-shift="sub">c</tspan></text><text x="115" y="169">E<tspan baseline-shift="sub">v</tspan></text><text x="410" y="144">禁带 E<tspan baseline-shift="sub">g</tspan></text><circle cx="320" cy="60" r="10" fill="#315bd6"/><text x="343" y="65">电子 −q</text><circle cx="320" cy="209" r="10" fill="white" stroke="#14816c" stroke-width="3"/><text x="343" y="215">空穴 +q</text><path d="M320 185V85m-6 8 6-8 6 8" fill="none" stroke="#315bd6" stroke-width="2" stroke-dasharray="6 5"/></svg><figcaption>自行绘制的概念图。能量轴不是空间位置；禁带宽度 E<sub>g</sub> = E<sub>c</sub> − E<sub>v</sub>。</figcaption></figure>
-<p>在理想本征半导体的 0 K 图像里，价带被填满，导带为空。满带中的态占据不能产生普通的净导电响应；部分占据的能带同时存在载流子和可到达的空态，才便于形成电流。判断导电能力不能只问“有没有电子”，还要问“有哪些可占据的状态”。</p>
-<p>半导体与绝缘体都有禁带，差异不能用一条绝对的带隙数值界线概括。对硅而言，室温带隙约为 1.1 eV。温度、掺杂及能带占据都会影响实际导电性质。</p></section>
-<section id="holes"><h2>空穴是对缺失电子的有效描述</h2><p>电子从价带激发到导带后，导带增加一个电子，价带留下一个未占据态。相邻价电子不断填补这个空位时，跟踪“空位的移动”比逐个跟踪所有价电子更简单：我们把它称作<strong>空穴</strong>，赋予有效电荷 +q；电子电荷为 −q，q &gt; 0。</p>
-<p>热产生会成对增加电子和空穴；复合则成对减少它们。在热平衡下，产生率与复合率相等，并不意味着产生和复合停止。在纯净、本征材料中，平衡浓度满足 n = p = n<sub>i</sub>。</p><aside class="callout"><strong>不要混淆</strong><p>“空穴移动”不意味着硅原子核在晶体中移动。空穴是价带中的载流子描述；电离施主留下的正离子固定在晶格上，也不能当作可移动空穴。</p></aside></section>
-<section id="doping"><p class="eyebrow">102N · 控制载流子</p><h2>掺杂改变多数载流子，不使整块材料带净电荷</h2>
-<div class="table-wrap"><table><thead><tr><th>掺杂</th><th>硅中的典型杂质</th><th>电离后的结果</th><th>多数载流子</th></tr></thead><tbody><tr><td>施主 Donor</td><td>磷、砷等五价元素</td><td>一个导带电子与固定正离子</td><td>电子，n 型</td></tr><tr><td>受主 Acceptor</td><td>硼等三价元素</td><td>一个价带空穴与固定负离子</td><td>空穴，p 型</td></tr></tbody></table></div>
-<p>施主能级靠近导带底，受主能级靠近价带顶。激活浅杂质所需能量通常远小于跨越整个禁带所需能量。因此，在合适温度与掺杂范围内，可以主要通过杂质控制自由载流子浓度。</p>
-<p>书稿用介电常数缩放氢原子模型来解释杂质束缚较弱。这是量级直觉；若要定量预测，还需要考虑有效质量等因素。不要把该简化估计当成所有杂质的精确电离能。</p>
-<h3>随温度变化的三个区域</h3><ol><li><strong>冻结区：</strong>温度很低，杂质未充分电离，自由载流子少。</li><li><strong>杂质主导区：</strong>杂质基本电离，多数载流子浓度主要由净掺杂决定。</li><li><strong>本征主导区：</strong>温度进一步升高，热产生的电子空穴对占主导，掺杂对浓度的相对影响减弱。</li></ol><p>浓度近似稳定不等于电阻完全不随温度改变；电阻还与载流子运动能力有关，后续课程再展开。</p></section>
-<section id="statistics"><h2>费米分布：占据概率不是载流子浓度</h2><p>在热平衡下，一个允许的单电子态被电子占据的概率由费米–狄拉克分布描述：</p><div class="equation">f(E) = 1 / {1 + exp[(E − E<sub>F</sub>)/(kT)]}</div>
-<p>E<sub>F</sub> 是费米能级，T 是绝对温度，k 是玻尔兹曼常数。对 T &gt; 0，有 f(E<sub>F</sub>) = 1/2；但若 E<sub>F</sub> 位于禁带内，该能量处并没有可供占据的能态。因此“概率为一半”不等于禁带里真的有一半电子。</p>
-<p>概率还需要乘以态密度，并在相应能带中积分，才能得到浓度。对非简并半导体，能带边缘距离费米能级足够远时，可采用 Boltzmann 近似。例如 E − E<sub>F</sub> ≳ 3kT 时：</p><div class="equation">f(E) ≈ exp[−(E − E<sub>F</sub>)/(kT)]</div>
-<h3>从分布到 n 和 p</h3><div class="equation">n = N<sub>C</sub> exp[(E<sub>F</sub> − E<sub>C</sub>)/(kT)]<br>p = N<sub>V</sub> exp[(E<sub>V</sub> − E<sub>F</sub>)/(kT)]</div>
-<p>N<sub>C</sub>、N<sub>V</sub> 是导带与价带的有效态密度。两式相乘，费米能级消去：</p><div class="equation">np = N<sub>C</sub>N<sub>V</sub> exp[−E<sub>g</sub>/(kT)] = n<sub>i</sub>²</div><p>这就是热平衡、非简并条件下的<strong>质量作用定律</strong>。在固定温度与材料参数下，提高 n 会降低 p；不要把它直接套到非平衡注入或强简并状态。</p>
-<p>以本征费米能级 E<sub>i</sub> 为参考，还可以写成：</p><div class="equation">n = n<sub>i</sub> exp[(E<sub>F</sub> − E<sub>i</sub>)/(kT)]<br>p = n<sub>i</sub> exp[(E<sub>i</sub> − E<sub>F</sub>)/(kT)]</div><p>E<sub>F</sub> 向上移动，电子增多、空穴减少；向下移动则相反。E<sub>i</sub> 也不必严格位于禁带正中：N<sub>C</sub> 与 N<sub>V</sub> 的差异会造成偏移。</p></section>
-<section id="lab"><p class="eyebrow">动手观察 · 自行补充的计算练习</p><h2>掺杂增加时，少数载流子去了哪里？</h2><p>在均匀、准中性体区，电荷中性给出 p + N<sub>D</sub><sup>+</sup> = n + N<sub>A</sub><sup>−</sup>。若杂质完全电离，令 ΔN = N<sub>D</sub> − N<sub>A</sub>，与 np = n<sub>i</sub>² 联立：</p><div class="equation">n − p = ΔN<br>n = [ΔN + √(ΔN² + 4n<sub>i</sub>²)] / 2，　p = n<sub>i</sub>²/n</div>
-<div class="lab"><div class="lab-controls"><label for="dopant">材料类型<select id="dopant"><option value="n">n 型：仅施主</option><option value="p">p 型：仅受主</option><option value="i">本征：无掺杂</option></select></label><label for="density">杂质浓度：<output id="dopant-value">10¹⁶ cm⁻³</output><input id="density" type="range" min="10" max="17" value="16" step="0.1"></label></div><div class="readouts" aria-live="polite"><div><span>电子 n / cm⁻³</span><strong id="electron-value">1.000 × 10¹⁶</strong></div><div><span>空穴 p / cm⁻³</span><strong id="hole-value">1.000 × 10⁴</strong></div><div><span>E<sub>F</sub> − E<sub>i</sub> / eV</span><strong id="fermi-value">+0.357</strong></div></div><svg id="density-chart" viewBox="0 0 600 160" role="img" aria-label="电子与空穴浓度的对数刻度条形图"><text x="15" y="43">电子</text><text x="15" y="93">空穴</text><rect x="80" y="20" width="480" height="30" rx="5" fill="#e9eef6"/><rect id="n-bar" x="80" y="20" width="416" height="30" rx="5" fill="#315bd6"/><rect x="80" y="70" width="480" height="30" rx="5" fill="#e9eef6"/><rect id="p-bar" x="80" y="70" width="32" height="30" rx="5" fill="#14816c"/><text x="80" y="132">10³</text><text x="286" y="132">10¹⁰</text><text x="526" y="132">10¹⁸</text><text x="200" y="155">对数刻度 · 浓度单位 cm⁻³</text></svg><p class="small">固定 T = 300 K，教学取 n<sub>i</sub> = 10¹⁰ cm⁻³、kT ≈ 0.02585 eV。仅用于平衡、非简并、完全电离的均匀体区；不用于冻结区、结耗尽区或高浓度简并情况。</p><noscript><p>交互需要 JavaScript。默认示例：施主浓度 10¹⁶ cm⁻³ 时，n ≈ 10¹⁶ cm⁻³，p ≈ 10⁴ cm⁻³。</p></noscript></div></section>
-<section id="review"><h2>用一个数值例题串起来</h2><p>仍取 300 K、n<sub>i</sub> = 10¹⁰ cm⁻³，只有施主且 N<sub>D</sub> = 10¹⁶ cm⁻³。因为 N<sub>D</sub> ≫ n<sub>i</sub>，完全电离时：</p><div class="equation">n ≈ N<sub>D</sub> = 10¹⁶ cm⁻³<br>p = n<sub>i</sub>²/n ≈ 10⁴ cm⁻³<br>E<sub>F</sub> − E<sub>i</sub> = kT ln(n/n<sub>i</sub>) ≈ 0.357 eV</div><p>这三个结果分别回答了“谁占多数”“少数还有多少”“费米能级向哪里移动”。注意单位必须一致：这里能量使用 eV，因此 k 取 8.617 × 10⁻⁵ eV/K。</p>
-<h3>合上笔记，检查理解</h3><details><summary>为什么满价带中的大量电子，不等于很强的导电能力？</summary><p>导电还需要可达的空态。理想满带在弱外场下没有产生普通净电流所需的占据变化；电子数量本身不足以判断导电性。</p></details><details><summary>n 型硅为什么通常仍然电中性？</summary><p>施主提供的负电电子与电离后固定的正离子相互平衡。n 型描述多数载流子的种类，不表示整块材料带负净电荷。</p></details><details><summary>把施主浓度提高十倍，n、p 和费米能级怎么变化？</summary><p>在相同温度、完全电离且杂质主导的非简并区，n 约增至十倍，p 约降至十分之一，E<sub>F</sub> 上移 kT ln 10。在 300 K 下约为 0.0595 eV。</p></details><details><summary>f(E) 与 n 的单位有什么区别？</summary><p>f(E) 是无量纲占据概率；n 是单位体积内的电子数，常用 cm⁻³。求 n 需要把概率和态密度结合，而不是直接把 f(E) 当成浓度。</p></details><details><summary>热平衡下 np = nᵢ²，是否意味着 n = p？</summary><p>不意味着。乘积相同可以对应很不相同的两项。只有本征材料等满足相应中性条件的情形，才有 n = p = n<sub>i</sub>。</p></details></section>
-<section id="sources"><h2>讲义与来源</h2><p>本篇是依据书稿整理的中文学习笔记，包含自行编写的解释、示意图与例题；不是逐字译文，也不声称已逐帧核对视频。</p><ul><li>Ali Hajimiri，<cite>Analog: Inexact Science, Vibrant Art</cite>，Draft 1/2023，第 1 章 §1.1.1–§1.1.4，书内页码 1–15（PDF 第 9–23 页；第 15 页仅取 §1.1.5 前的内容）。<a href="https://chic.caltech.edu/links/">官方书稿下载入口</a>。</li><li><a href="https://www.youtube.com/watch?v=403CnTftB4M">101N · Energy bands, Electrons and Holes</a>。</li><li><a href="https://www.youtube.com/watch?v=cOILmRaS5tc">102N · Doping, Carrier Density, Distributions</a>。</li></ul><p class="small">书稿允许个人使用，不允许转载到其他网站。本项目不存放或分割发布原书 PDF。本站为个人学习整理，与 Caltech 无隶属关系。</p></section>
-<div class="end-note"><strong>本次内容到这里</strong><p>103N“漂移与扩散”及后续正文待本篇确认后继续整理。</p><a href="../index.html#curriculum">返回完整课程目录</a></div>
+
+<section id="resistance">
+  <h2>1.1.1　宏观性质</h2>
+  <p>设均匀薄膜的电阻率为 ρ，长度、宽度和厚度分别为 L、W、t。沿长度方向通电，截面积为 Wt，电阻为</p>
+  <div class="eq">R = ρL/(Wt) = R<sub>□</sub> · L/W，　R<sub>□</sub> = ρ/t。 <small>（1.1–1.2）</small></div>
+  <p>R<sub>□</sub> 称为方块电阻，单位为 Ω/□。厚度和电阻率给定时，阻值由长宽比 L/W 决定。对任意边长的正方形薄膜，若两条对边均为等势电极，对边间的电阻即为 R<sub>□</sub>。</p>
+</section>
+
+<section id="bands">
+  <h2>1.1.2　微观图像</h2>
+  <p>孤立原子的束缚电子具有离散能量。以氢原子的玻尔模型为例，电子的德布罗意波长为 λ = h/p。轨道周长满足驻波条件 2πr = jλ，其中 j 为正整数。结合库仑力提供向心力的条件，可得能级 E<sub>j</sub> = −13.6 eV/j²。</p>
+  <p>原子聚集成晶体时，相邻原子轨道耦合，单个原子的能级分裂为许多能量接近的允许态，形成能带。硅的价带顶 E<sub>V</sub> 与导带底 E<sub>C</sub> 之间为禁带，带隙 E<sub>g</sub> = E<sub>C</sub> − E<sub>V</sub>，室温下约为 1.1 eV。</p>
+  <p id="holes">在 0 K 的理想本征硅中，价带全满，导带全空。满带内各态的电流贡献相互抵消。升温后，价电子可受热激发进入导带，在价带留下一个空态。邻近电子依次填入该空态，相当于一个带电量 +q 的<strong>空穴</strong>沿相反方向移动。</p>
+  <p>一次带间激发产生一个电子和一个空穴，复合则使一对载流子消失。热平衡时，产生率等于复合率。本征材料中的电子浓度 n 与空穴浓度 p 相等，记为 n = p = n<sub>i</sub>。</p>
+</section>
+
+<section id="doping">
+  <h2>1.1.3　掺杂</h2>
+  <p>硅原子以四个价电子与近邻形成共价键。磷取代硅时，第五个价电子受束缚较弱，其能级靠近导带底。电子受热进入导带后，磷原子成为固定的正离子。这类杂质称为<strong>施主</strong>。硼只有三个价电子，取代硅后可从价带接受一个电子，成为固定的负离子，并在价带留下一个空穴。这类杂质称为<strong>受主</strong>，其能级靠近价带顶。</p>
+  <p>以仅含浅施主的硅为例，升温过程中有三个浓度区间。低温时，施主仅部分电离，电子浓度随温度上升。施主充分电离且热产生的载流子仍较少时，电子浓度近似等于施主浓度 N<sub>D</sub>。当 n<sub>i</sub> 远大于 N<sub>D</sub> 时，本征激发占主导，电子与空穴浓度均趋近 n<sub>i</sub>。</p>
+</section>
+
+<section id="statistics">
+  <h2>1.1.4　载流子分布</h2>
+  <p>在温度 T &gt; 0 的热平衡状态下，能量 E 处的单电子态被占据的概率服从费米–狄拉克分布。记 E<sub>F</sub> 为费米能级，k 为玻尔兹曼常数，则</p>
+  <div class="eq">f(E) = 1 / {1 + exp[(E − E<sub>F</sub>)/(kT)]}。 <small>（1.10）</small></div>
+  <p>在 E = E<sub>F</sub> 处，f(E) = 1/2。当 E − E<sub>F</sub> 远大于 kT 时，f(E) ≈ exp[−(E − E<sub>F</sub>)/(kT)]。类似地，当 E<sub>F</sub> − E 远大于 kT 时，空态概率 1 − f(E) ≈ exp[(E − E<sub>F</sub>)/(kT)]。</p>
+  <p>在非简并条件下，用上述近似分别对导带的已占据态和价带的空态求和，得到</p>
+  <div class="eq">n = N<sub>C</sub> exp[(E<sub>F</sub> − E<sub>C</sub>)/(kT)]，<br>
+    p = N<sub>V</sub> exp[(E<sub>V</sub> − E<sub>F</sub>)/(kT)]。 <small>（1.14–1.15）</small></div>
+  <p>N<sub>C</sub> 和 N<sub>V</sub> 分别为导带和价带的有效态密度。记同温度下的本征费米能级为 E<sub>i</sub>。在上两式中令 E<sub>F</sub> = E<sub>i</sub>，即得本征浓度 n<sub>i</sub>。将各浓度除以其本征值，有</p>
+  <div class="eq">n/n<sub>i</sub> = exp[(E<sub>F</sub> − E<sub>i</sub>)/(kT)]，<br>
+    p/n<sub>i</sub> = exp[(E<sub>i</sub> − E<sub>F</sub>)/(kT)]。 <small>（据 1.17）</small></div>
+  <p>两式相乘，费米能级消去，得到质量作用定律</p>
+  <div class="eq">np = n<sub>i</sub><sup>2</sup>。 <small>（1.18）</small></div>
+  <p>对给定材料和温度，n<sub>i</sub> 为定值。施主掺杂使 E<sub>F</sub> 上移，n 增大，p 按相同比例减小。受主掺杂时，变化方向相反。</p>
+</section>
+
+<footer id="sources">
+  <p>书稿依据　Ali Hajimiri，<cite>Analog: Inexact Science, Vibrant Art</cite>，2023 年 1 月草稿，第 1–15 页（至 §1.1.4 末）。括号内为书稿式号。<a href="https://chic.caltech.edu/links/">官方书稿</a></p>
+</footer>

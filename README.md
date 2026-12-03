@@ -15,7 +15,7 @@
 - `lecture-notes/`：笔记正文源文件；每个主题一篇，合并相关视频。
 - `topic-outline.json`：已确认的课程目录。
 - `playlist-videos.json`：官方播放列表标题与视频 ID。
-- `assets/`：样式与交互脚本。
+- `assets/`：静态讲义样式。
 - `build.py`：使用 Python 标准库构建网站。
 - `docs/`：GitHub Pages 发布目录，生成后提交。
 
@@ -28,10 +28,10 @@ python -m http.server 8000 --directory docs
 
 打开 http://localhost:8000 。修改源文件后重新运行构建，再提交源文件和 `docs/`。GitHub Pages 从 `main` 分支的 `/docs` 发布。
 
-正文公式使用 HTML 上下标，不依赖外部数学渲染服务。交互实验演示热平衡、非简并、完全电离模型；具体假设见正文。没有 JavaScript 时仍可阅读正文与展开原生目录。
+课程目录和讲义均为纯 HTML 和 CSS。正文沿用书稿小节及公式编号，可直接打印。
 
 ## 来源与版权
 
-书稿仅供个人使用，不允许二次网站转载。本仓库不包含原书 PDF、扫描页或分割后的原文讲义。笔记以自行编写的解释、示意图、计算例题为主，标明书稿章节和视频来源；并非逐字译文或完整视频转录。
+讲义以中文概述书稿内容，附官方书稿及视频链接。原书 PDF 仅供个人使用，请从作者网站获取。
 
 网站的信息结构参考 https://qihongruan.github.io/cs336/ ，代码与正文独立编写。
