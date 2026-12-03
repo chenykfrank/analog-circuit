@@ -1,0 +1,366 @@
+[
+  {
+    "id": "403CnTftB4M",
+    "title": "101N. Basic Solid-State Physics: Energy bands, Electrons and Holes"
+  },
+  {
+    "id": "cOILmRaS5tc",
+    "title": "102N. Basic Solid-State Physics: Doping, Carrier Density, Distributions"
+  },
+  {
+    "id": "bcohloKhWB0",
+    "title": "103N. Carrier Movement in Semiconductors, Drift and Diffusion"
+  },
+  {
+    "id": "O_ntPMM0EQA",
+    "title": "104N. PN Junction, Depletion Region, Diode Equation"
+  },
+  {
+    "id": "nSsaHG643xc",
+    "title": "105N. PN Junction, Junction Capacitance, Doping Profile"
+  },
+  {
+    "id": "KcTlDFAGkJI",
+    "title": "106N. Bipolar Junction Transistor, basic operation, current flow properties, doping Profile"
+  },
+  {
+    "id": "lAiagJ4SW3w",
+    "title": "107N. Bipolar transistor: Early effect, Ebers-Moll model, large-signal T- & pi-models, dynamics"
+  },
+  {
+    "id": "VvvuZiNUJOc",
+    "title": "108N. MOS Capacitor: Energy band diagram, accumulation, depletion, and inversion, threshold voltage"
+  },
+  {
+    "id": "wfBPCjaVABY",
+    "title": "109N. MOSFET Introduction, threshold and body effect, IV characteristic in linear region"
+  },
+  {
+    "id": "xdAUn2x9DBY",
+    "title": "110N. MOSFET IV Characteristics Derivation, Regions of Operation, Channel length modulation"
+  },
+  {
+    "id": "XEp13G7g8GQ",
+    "title": "111N. MOSFET Channel charge in pinch-off, Channel capacitance calculations"
+  },
+  {
+    "id": "K0LU7qvpoMg",
+    "title": "112N. Velocity saturated MOSFETs, short channel effects, SOI, FinFET, Pillar FET, Strained Silicon"
+  },
+  {
+    "id": "Mr5o70O8qQM",
+    "title": "113N. MOSFET Sub-threshold behavior"
+  },
+  {
+    "id": "-wEV3sHTKNA",
+    "title": "114N. Kelvin Generator, water FET, positive feedback."
+  },
+  {
+    "id": "5vvnNuZ-ARA",
+    "title": "115N. Small-signal model, MOS vs. BJT, core transistor behavior, transconductance"
+  },
+  {
+    "id": "3edN_wT5riE",
+    "title": "116N. Small-signal model, MOS vs. BJT, input and output resistance, capacitance, cut-off"
+  },
+  {
+    "id": "nKqqZ-SbSwU",
+    "title": "117N. Circuit and network theory brief overview, nodal analysis, theorems."
+  },
+  {
+    "id": "pnCqLdMO3h8",
+    "title": "118N. Economics of Integrated Circuits, Yield, Pricing"
+  },
+  {
+    "id": "pmahBH6QlXE",
+    "title": "119N. (Pt.1) Amplifier Fundamentals, MOS, BJT, and ATD (arbitrary 3-terminal device), maximum gain"
+  },
+  {
+    "id": "ZaZi9V4zwoA",
+    "title": "120N. (Pt.2) Amplifier Fundamentals, MOS, BJT, and ATD (arbitrary 3-terminal device), maximum gain"
+  },
+  {
+    "id": "sNh4YDMj8ok",
+    "title": "121N. (Pt. 1) BJT Amplifier, Emitter Degeneration, Transfer characteristics and gain"
+  },
+  {
+    "id": "SHNtb3f60zA",
+    "title": "122N. (Pt. 2) BJT Amplifier, Emitter follower, common-based, cascode, active load, maximum gain"
+  },
+  {
+    "id": "Nebz-5-8i6I",
+    "title": "123N. (Pt. 1) MOS amplifier stages: Source degeneration, input and output impedances"
+  },
+  {
+    "id": "Qb9QeQc5tN0",
+    "title": "124N. (Pt. 2) MOS amplifier stages: common-drain, common-gate, cascade, increasing the gain"
+  },
+  {
+    "id": "dc2oQssXcXE",
+    "title": "125N. Two transistor stages: cascade, folded cascade, active load, Darlington, current mirror"
+  },
+  {
+    "id": "_MXrgcelKMM",
+    "title": "126N. Differential Signaling and differential pair: core concept and large signal behavior (BJT)"
+  },
+  {
+    "id": "BG_Ny9Prx5s",
+    "title": "127N. (Pt. 1) Differential Amplifiers: MOS, BJT, and ATD"
+  },
+  {
+    "id": "BlArdeugL2o",
+    "title": "128N. (Pt. 2) Differential Amplifiers: MOS, BJT, and ATD"
+  },
+  {
+    "id": "56hwGe69r94",
+    "title": "129N. Differential amplifier with active load. Differential-to-single-ended conversion."
+  },
+  {
+    "id": "oNwSJNugZfM",
+    "title": "130N. MOS Differential-to-Single-Ended Conversion. Gain Enhancement"
+  },
+  {
+    "id": "7aUuIgh3S9c",
+    "title": "131N. Basic Biasing Concepts"
+  },
+  {
+    "id": "c-eKgWp657s",
+    "title": "132N. Integrated circuit biasing, current mirrors, headroom"
+  },
+  {
+    "id": "rZ8WBV8OYMI",
+    "title": "133N Process, Supply, and Temperature Independent Biasing"
+  },
+  {
+    "id": "AMgrGvzCTck",
+    "title": "134N. Scaled bandgap reference, adjustable voltage PVT independent references."
+  },
+  {
+    "id": "1px4JAzHxCo",
+    "title": "135N. Driver stages, output stages, Class A and Class B"
+  },
+  {
+    "id": "fgmxeWbwupY",
+    "title": "136N. Op-Amp Design: Basic MOS Op-Amp"
+  },
+  {
+    "id": "OFOgNsqet8Y",
+    "title": "137N. MOS Op-Amp Design Examples"
+  },
+  {
+    "id": "SftpGR_C48k",
+    "title": "138N. BJT Op-Amp Design Example"
+  },
+  {
+    "id": "vkFCbCcHQ1I",
+    "title": "139N. High frequency: transfer functions, lower pass and high pass response."
+  },
+  {
+    "id": "y2hwrua5THE",
+    "title": "140N. Time- and transfer-constants in 1st order system"
+  },
+  {
+    "id": "qYDYOYvUPJQ",
+    "title": "141N. 1st Order high-frequency TTC analysis of common source and common drain"
+  },
+  {
+    "id": "JVkdmXIDX3M",
+    "title": "142N. Zero/pole in 1st order system, step response, undershoot and overshoot"
+  },
+  {
+    "id": "b3-RZZ5IbX0",
+    "title": "143N. Miller multiplication and effect, input impedance of common-source"
+  },
+  {
+    "id": "g41rlkuvX_k",
+    "title": "144N. Zero-value time and transfer constants (ZVT), b1 and a1 term calculation"
+  },
+  {
+    "id": "_EVgabKjaeg",
+    "title": "145N. Bandwidth estimation using ZVT, High-frequency Amplifier design example"
+  },
+  {
+    "id": "afF9D8kA2v8",
+    "title": "146N. When ZVT bandwidth estimation fails"
+  },
+  {
+    "id": "et_Un-IGr7o",
+    "title": "147N.Taking zeros into account in ZVT bandwidth estimate"
+  },
+  {
+    "id": "eQBnFCoKYQ0",
+    "title": "148N. Creation of zeros: series RC branch in parallel"
+  },
+  {
+    "id": "E0--UePzwZM",
+    "title": "149N. Creation of zeros: parallel signal paths"
+  },
+  {
+    "id": "cQCJQK28SQc",
+    "title": "150N. Generalized Time- and Transfer constants; higher order terms"
+  },
+  {
+    "id": "GRd0H7Yk_9w",
+    "title": "151N. TTC Examples, 2nd Order System, Quality Factor and Natural Frequency"
+  },
+  {
+    "id": "KaiqlKB8WEg",
+    "title": "152N.TTC Examples, negative resistance, oscillator, RLC circuit"
+  },
+  {
+    "id": "tAlG5jCOwQA",
+    "title": "153N. High Frequency behavior of basic amplifier stages (CS, CE, CD, CC, CG, CB) using TTC"
+  },
+  {
+    "id": "YJlkSxU6QRw",
+    "title": "154N. Uncoupled time-constants, independent poles and zeros, observable dynamics"
+  },
+  {
+    "id": "2wO5AP8HzW8",
+    "title": "155N. Low Cut-off Frequency Estimation, Infinite value time-constants (IVT)"
+  },
+  {
+    "id": "oQX5rCE8owk",
+    "title": "156N. Discrete vs. Integrated Variations, Low Cut-Off Estimation with IVT example"
+  },
+  {
+    "id": "0vKH4yLc9ic",
+    "title": "157N. Broadband amplifiers, gain-bandwidth product, optimum gain per stage"
+  },
+  {
+    "id": "lWjGSSr_uMo",
+    "title": "158N. Feedback: Asymptotic Transfer Function, 1st Order Analysis, Rapid design"
+  },
+  {
+    "id": "L-fihvU3VC8",
+    "title": "159N. Feedback dynamics, forward and feedback path frequency effect, feedback sensitivity reduction"
+  },
+  {
+    "id": "dYmPGEy5hGU",
+    "title": "160N. Effect of Feedback on Nonlinearity"
+  },
+  {
+    "id": "lX0BOZYA97A",
+    "title": "161N. Return Ratio, Asymptotic Gain Formula, Direct forward transfer"
+  },
+  {
+    "id": "aJmtSwoRf3w",
+    "title": "162N. Active feedback, dual feedback loop, Source dependence of return ratio examples."
+  },
+  {
+    "id": "AdYTO5GimFo",
+    "title": "163N. Port Impedance under Feedback, Blackman Formula"
+  },
+  {
+    "id": "mYpGN2SYVng",
+    "title": "164N. Unilateral Loop gain, voltage and current loop gains"
+  },
+  {
+    "id": "ta9eOsuz5LQ",
+    "title": "165N. Bilateral loop gain, derivation, feedback"
+  },
+  {
+    "id": "a6ZqizsJtrI",
+    "title": "166N. Instability and conditional stability, circuit examples."
+  },
+  {
+    "id": "Nmu691658ck",
+    "title": "167N. Stability criteria: Routh-Hurwitz, Nyquist derivation"
+  },
+  {
+    "id": "12c5vRKjqqw",
+    "title": "168N. Nonlinear stability criteria: Circle criterion, off-axis circle criterion"
+  },
+  {
+    "id": "xkSygQxvf5s",
+    "title": "169N. Phase margin and gain margin"
+  },
+  {
+    "id": "QhE55Dvwsk0",
+    "title": "170N. Feedback amplifier compensation, general view for 1st, 2nd, and 3rd order system"
+  },
+  {
+    "id": "cxEwIPA0I0M",
+    "title": "171N. Circuit compensation techniques, one- and two-stage op-amp, Miller compensation"
+  },
+  {
+    "id": "Krz3Xk7kyH0",
+    "title": "172N. Overview of random variable, PSD, auto- and cross-correlation"
+  },
+  {
+    "id": "D0imKJvZyyk",
+    "title": "173N. Thermal white noise physics, properties, and spectrum, KT/C noise, total available noise power"
+  },
+  {
+    "id": "Wu4cB9qbrBk",
+    "title": "174N. Shot noise, burst noise, flicker(1/f) noise, avalanche noise"
+  },
+  {
+    "id": "sj2MmUKAS94",
+    "title": "175N. Noise models for pn-junction diode, bipolar transistor, and MOS transistor"
+  },
+  {
+    "id": "XgwYOPLAuSY",
+    "title": "176N. Intro. to amplifier noise, output noise, and input-referred noise"
+  },
+  {
+    "id": "C43UYiwoFp4",
+    "title": "177N. Input-referred noise, 2-port noise model, common-emitter"
+  },
+  {
+    "id": "BWMYLqorUBg",
+    "title": "178N. Noise behavior of basic stages, input-referred noise vs. frequency, Friis formula"
+  },
+  {
+    "id": "YlP2u1mqw7A",
+    "title": "179N. Intro to comparators and offset cancellation"
+  },
+  {
+    "id": "dfCjXALgByo",
+    "title": "180N. Latch dynamics, latched comparator"
+  },
+  {
+    "id": "ljlDriLo_7U",
+    "title": "181N. Intro to data converters metrics, basic DAC"
+  },
+  {
+    "id": "d4jtbdbFiJY",
+    "title": "182N. Basic digital-to-analog converter architectures"
+  },
+  {
+    "id": "8mQqRIEWM-8",
+    "title": "183N. Basic analog-to-digital converter architectures"
+  },
+  {
+    "id": "L7uazLiHC7o",
+    "title": "184N. Oscillator general topology, large signal Gm, amplitude and frequency calculation"
+  },
+  {
+    "id": "wByzymJ0Ppc",
+    "title": "185N. Phase noise in oscillators (introduction)"
+  },
+  {
+    "id": "nzbgHlIvOqM",
+    "title": "186N. Oscillator design, noise shifting oscillator example"
+  },
+  {
+    "id": "aVd7vAeJYzk",
+    "title": "187N. Intro. to phase-locked loops (PLL) noise"
+  },
+  {
+    "id": "8GLpBE5n5Cw",
+    "title": "188N. Intro. to RF power amplifiers"
+  },
+  {
+    "id": "tGE1DNf58jg",
+    "title": "189N. Brief course summary"
+  },
+  {
+    "id": "I9A9BeGJsEM",
+    "title": "Time and Transfer Constants in Circuits (High Frequency Circuit Analysis)"
+  },
+  {
+    "id": "87vkoxaI9DQ",
+    "title": "Feedback Circuit Analysis and Design (Overview)"
+  }
+]

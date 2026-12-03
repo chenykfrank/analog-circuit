@@ -1,0 +1,479 @@
+{
+  "status": "draft_for_user_review",
+  "source_book": "Analog: Inexact Science, Vibrant Art (Draft 1/2023)",
+  "source_page": "https://chic.caltech.edu/links/",
+  "playlist_url": "https://www.youtube.com/playlist?list=PLc7Gz02Znph-c2-ssFpRrzYwbzplXfXUT",
+  "modules": [
+    {
+      "title": "器件物理与模型",
+      "topics": [
+        {
+          "number": 1,
+          "title": "半导体基础：能带、载流子与掺杂",
+          "lecture_numbers": [
+            "101N",
+            "102N"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "载流子输运：漂移与扩散",
+          "lecture_numbers": [
+            "103N"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "PN 结：二极管方程、结电容与掺杂分布",
+          "lecture_numbers": [
+            "104N",
+            "105N"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "BJT：工作原理、Early 效应与大信号模型",
+          "lecture_numbers": [
+            "106N",
+            "107N"
+          ]
+        },
+        {
+          "number": 5,
+          "title": "MOS 电容与阈值电压",
+          "lecture_numbers": [
+            "108N"
+          ]
+        },
+        {
+          "number": 6,
+          "title": "MOSFET：工作区、I–V 特性与沟道长度调制",
+          "lecture_numbers": [
+            "109N",
+            "110N"
+          ]
+        },
+        {
+          "number": 7,
+          "title": "MOSFET 沟道电荷与电容",
+          "lecture_numbers": [
+            "111N"
+          ]
+        },
+        {
+          "number": 8,
+          "title": "短沟道效应与先进晶体管结构",
+          "lecture_numbers": [
+            "112N"
+          ]
+        },
+        {
+          "number": 9,
+          "title": "MOSFET 亚阈值特性",
+          "lecture_numbers": [
+            "113N"
+          ]
+        },
+        {
+          "number": 10,
+          "title": "Kelvin 发电机与正反馈演示",
+          "lecture_numbers": [
+            "114N"
+          ]
+        },
+        {
+          "number": 11,
+          "title": "晶体管小信号模型：MOS 与 BJT 对比",
+          "lecture_numbers": [
+            "115N",
+            "116N"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "电路基础与低频放大器",
+      "topics": [
+        {
+          "number": 12,
+          "title": "电路与网络理论回顾",
+          "lecture_numbers": [
+            "117N"
+          ]
+        },
+        {
+          "number": 13,
+          "title": "集成电路经济学：良率与成本",
+          "lecture_numbers": [
+            "118N"
+          ]
+        },
+        {
+          "number": 14,
+          "title": "放大器基本原理与最大增益",
+          "lecture_numbers": [
+            "119N",
+            "120N"
+          ]
+        },
+        {
+          "number": 15,
+          "title": "BJT 基本放大级",
+          "lecture_numbers": [
+            "121N",
+            "122N"
+          ]
+        },
+        {
+          "number": 16,
+          "title": "MOS 基本放大级",
+          "lecture_numbers": [
+            "123N",
+            "124N"
+          ]
+        },
+        {
+          "number": 17,
+          "title": "双晶体管电路：级联、有源负载与电流镜",
+          "lecture_numbers": [
+            "125N"
+          ]
+        },
+        {
+          "number": 18,
+          "title": "差分信号与差分放大器",
+          "lecture_numbers": [
+            "126N",
+            "127N",
+            "128N"
+          ]
+        },
+        {
+          "number": 19,
+          "title": "有源负载、差分转单端与增益提升",
+          "lecture_numbers": [
+            "129N",
+            "130N"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "偏置与运算放大器",
+      "topics": [
+        {
+          "number": 20,
+          "title": "偏置基础、电流镜与电压裕量",
+          "lecture_numbers": [
+            "131N",
+            "132N"
+          ]
+        },
+        {
+          "number": 21,
+          "title": "PVT 无关偏置与带隙基准",
+          "lecture_numbers": [
+            "133N",
+            "134N"
+          ]
+        },
+        {
+          "number": 22,
+          "title": "驱动与输出级：A 类和 B 类",
+          "lecture_numbers": [
+            "135N"
+          ]
+        },
+        {
+          "number": 23,
+          "title": "运算放大器设计：MOS 与 BJT 实例",
+          "lecture_numbers": [
+            "136N",
+            "137N",
+            "138N"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "频率响应与时间常数法",
+      "topics": [
+        {
+          "number": 24,
+          "title": "传递函数与高低通响应",
+          "lecture_numbers": [
+            "139N"
+          ]
+        },
+        {
+          "number": 25,
+          "title": "一阶 TTC 分析：时间常数、零极点与阶跃响应",
+          "lecture_numbers": [
+            "140N",
+            "141N",
+            "142N"
+          ]
+        },
+        {
+          "number": 26,
+          "title": "Miller 效应与输入阻抗",
+          "lecture_numbers": [
+            "143N"
+          ]
+        },
+        {
+          "number": 27,
+          "title": "零值时间常数：带宽估计、失效条件与零点修正",
+          "lecture_numbers": [
+            "144N",
+            "145N",
+            "146N",
+            "147N"
+          ]
+        },
+        {
+          "number": 28,
+          "title": "零点形成机制：RC 支路与并行信号通路",
+          "lecture_numbers": [
+            "148N",
+            "149N"
+          ]
+        },
+        {
+          "number": 29,
+          "title": "广义 TTC：高阶项、二阶系统与电路实例",
+          "lecture_numbers": [
+            "150N",
+            "151N",
+            "152N"
+          ]
+        },
+        {
+          "number": 30,
+          "title": "基本放大级的高频行为",
+          "lecture_numbers": [
+            "153N"
+          ]
+        },
+        {
+          "number": 31,
+          "title": "解耦时间常数、独立零极点与可观测动态",
+          "lecture_numbers": [
+            "154N"
+          ]
+        },
+        {
+          "number": 32,
+          "title": "无限值时间常数与低截止频率估计",
+          "lecture_numbers": [
+            "155N",
+            "156N"
+          ]
+        },
+        {
+          "number": 33,
+          "title": "宽带放大器与增益带宽积",
+          "lecture_numbers": [
+            "157N"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "反馈分析",
+      "topics": [
+        {
+          "number": 34,
+          "title": "反馈基础：渐近传递函数、动态与灵敏度",
+          "lecture_numbers": [
+            "158N",
+            "159N"
+          ]
+        },
+        {
+          "number": 35,
+          "title": "反馈对非线性的影响",
+          "lecture_numbers": [
+            "160N"
+          ]
+        },
+        {
+          "number": 36,
+          "title": "返回比、渐近增益公式与多反馈通路",
+          "lecture_numbers": [
+            "161N",
+            "162N"
+          ]
+        },
+        {
+          "number": 37,
+          "title": "反馈下的端口阻抗与 Blackman 公式",
+          "lecture_numbers": [
+            "163N"
+          ]
+        },
+        {
+          "number": 38,
+          "title": "环路增益：单向与双向分析",
+          "lecture_numbers": [
+            "164N",
+            "165N"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "稳定性与补偿",
+      "topics": [
+        {
+          "number": 39,
+          "title": "不稳定性与条件稳定",
+          "lecture_numbers": [
+            "166N"
+          ]
+        },
+        {
+          "number": 40,
+          "title": "Routh–Hurwitz 与 Nyquist 稳定判据",
+          "lecture_numbers": [
+            "167N"
+          ]
+        },
+        {
+          "number": 41,
+          "title": "非线性稳定性：圆判据",
+          "lecture_numbers": [
+            "168N"
+          ]
+        },
+        {
+          "number": 42,
+          "title": "相位裕度与增益裕度",
+          "lecture_numbers": [
+            "169N"
+          ]
+        },
+        {
+          "number": 43,
+          "title": "放大器补偿与 Miller 补偿",
+          "lecture_numbers": [
+            "170N",
+            "171N"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "噪声",
+      "topics": [
+        {
+          "number": 44,
+          "title": "随机变量、功率谱密度与相关函数",
+          "lecture_numbers": [
+            "172N"
+          ]
+        },
+        {
+          "number": 45,
+          "title": "噪声来源：热噪声、散粒噪声与低频噪声",
+          "lecture_numbers": [
+            "173N",
+            "174N"
+          ]
+        },
+        {
+          "number": 46,
+          "title": "二极管、BJT 与 MOSFET 的噪声模型",
+          "lecture_numbers": [
+            "175N"
+          ]
+        },
+        {
+          "number": 47,
+          "title": "放大器噪声：输入等效模型与级联噪声",
+          "lecture_numbers": [
+            "176N",
+            "177N",
+            "178N"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "比较器、转换器与振荡系统",
+      "topics": [
+        {
+          "number": 48,
+          "title": "比较器：失调消除与锁存动态",
+          "lecture_numbers": [
+            "179N",
+            "180N"
+          ]
+        },
+        {
+          "number": 49,
+          "title": "数据转换指标与 DAC 架构",
+          "lecture_numbers": [
+            "181N",
+            "182N"
+          ]
+        },
+        {
+          "number": 50,
+          "title": "ADC 基本架构",
+          "lecture_numbers": [
+            "183N"
+          ]
+        },
+        {
+          "number": 51,
+          "title": "振荡器：拓扑、振幅与频率",
+          "lecture_numbers": [
+            "184N"
+          ]
+        },
+        {
+          "number": 52,
+          "title": "振荡器相位噪声与设计实例",
+          "lecture_numbers": [
+            "185N",
+            "186N"
+          ]
+        },
+        {
+          "number": 53,
+          "title": "锁相环与噪声入门",
+          "lecture_numbers": [
+            "187N"
+          ]
+        },
+        {
+          "number": 54,
+          "title": "射频功率放大器入门",
+          "lecture_numbers": [
+            "188N"
+          ]
+        },
+        {
+          "number": 55,
+          "title": "课程总结",
+          "lecture_numbers": [
+            "189N"
+          ]
+        }
+      ]
+    }
+  ],
+  "supplements": [
+    {
+      "title": "Time and Transfer Constants in Circuits (High Frequency Circuit Analysis)",
+      "url": "https://www.youtube.com/watch?v=I9A9BeGJsEM",
+      "module": "频率响应与时间常数法"
+    },
+    {
+      "title": "Feedback Circuit Analysis and Design (Overview)",
+      "url": "https://www.youtube.com/watch?v=87vkoxaI9DQ",
+      "module": "反馈分析"
+    }
+  ]
+}
