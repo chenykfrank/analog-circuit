@@ -8,14 +8,14 @@
 
 ## 当前范围
 
-8 个模块、55 个主题的目录。正文仅完成 **101N–102N**，合并为“半导体基础：能带、载流子与掺杂”。其余内容等待审核后继续。
+目录含 8 个模块、55 个主题。第一讲《固态基础》依据三页手写稿 *L1 Basic Solid State* 整理，列于 101N–102N 条目下。
 
 ## 文件结构
 
 - `lecture-notes/`：笔记正文源文件；每个主题一篇，合并相关视频。
 - `topic-outline.json`：已确认的课程目录。
 - `playlist-videos.json`：官方播放列表标题与视频 ID。
-- `assets/`：静态讲义样式。
+- `assets/`：静态讲义样式及重绘的插图。
 - `build.py`：使用 Python 标准库构建网站。
 - `docs/`：GitHub Pages 发布目录，生成后提交。
 
@@ -28,7 +28,7 @@ python -m http.server 8000 --directory docs
 
 打开 http://localhost:8000 。修改源文件后重新运行构建，再提交源文件和 `docs/`。GitHub Pages 从 `main` 分支的 `/docs` 发布。
 
-课程目录和讲义均为纯 HTML 和 CSS。正文沿用书稿小节及公式编号，可直接打印。
+课程目录和讲义为静态页面，可直接打印。第一讲三节依次对应手写稿三页。
 
 ## 来源与版权
 

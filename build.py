@@ -55,10 +55,11 @@ def build():
     (OUT / LESSON.parent).mkdir(parents=True, exist_ok=True)
     (OUT / "assets").mkdir(exist_ok=True)
     shutil.copyfile(ROOT / "assets/style.css", OUT / "assets/style.css")
+    shutil.copytree(ROOT / "assets/l1", OUT / "assets/l1", dirs_exist_ok=True)
     (OUT / ".nojekyll").touch()
     (OUT / "index.html").write_text(page("课程目录", course_index(outline)), encoding="utf-8")
     body = (ROOT / LESSON).read_text(encoding="utf-8")
-    (OUT / LESSON).write_text(page("101N–102N · 半导体材料", body, "../"), encoding="utf-8")
+    (OUT / LESSON).write_text(page("第一讲 · 固态基础", body, "../"), encoding="utf-8")
 
 
 if __name__ == "__main__":

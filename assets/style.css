@@ -16,6 +16,17 @@ footer { margin-top: 2.2em; border-top-width: 1px; }
 nav, footer, .meta, .range, .eq small { font-size: .87rem; color: #505050; }
 .eq { margin: .9em 0; padding-left: 1.2em; font-family: Cambria, Georgia, serif; }
 .eq small { white-space: nowrap; }
+h3 { font-size: 1.05rem; margin: 1.15em 0 .3em; }
+figure { max-width: 34rem; margin: 1.25em auto; }
+figure img { display: block; width: 100%; height: auto; }
+figcaption, caption { font-size: .88rem; }
+figcaption { margin-top: .4em; }
+table { border-collapse: collapse; margin: 1em auto; text-align: center; }
+caption { margin-bottom: .25em; }
+th, td { padding: .12em 1.35em; }
+thead { border-block: 1px solid #777; }
+tbody { border-bottom: 1px solid #777; }
+.regions { list-style-type: upper-roman; }
 sub, sup { font-size: .73em; line-height: 0; }
 ol { padding-left: 2.25em; }
 li { margin: .25em 0; padding-left: .2em; }
@@ -29,5 +40,5 @@ li { margin: .25em 0; padding-left: .2em; }
   nav { display: none; }
   a { color: inherit; }
   h2 { break-after: avoid; }
-  .eq { break-inside: avoid; }
+  .eq, figure, table { break-inside: avoid; }
 }
